@@ -1,0 +1,692 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="https://unpkg.com/tailwindcss@^1.0/dist/tailwind.min.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+         body{
+            background-color: wheat;
+         }
+        /* header {
+            background-color: rgb(158, 52, 13);
+            position: sticky;
+            top: 0px;
+
+        } */
+
+        .navbar a {
+            color: black;
+            font-size: 22px;
+            font-weight: 600;
+            transition: 0.3s ease;
+
+
+        }
+
+        /* .btn {
+            background-color: rgb(100, 105, 119);
+            width: 100px;
+            color: black;
+            font-size: 22px;
+            font-weight: bold;
+        } */
+
+        .top {
+            background: url("https://images.pexels.com/photos/20408435/pexels-photo-20408435.jpeg") no-repeat center center;
+            background-size: cover;
+        }
+        .heading{
+            color: white;
+            text-align: center;
+            font-size: 42px;
+        }
+        .para{
+            color: white;
+            text-align: center;
+         }
+         .menu{
+            text-align: center;
+            font-size: 32px;
+            color: black;
+            font-weight: 700;
+            padding-top: 32px;
+          }
+    </style>
+</head>
+
+
+<body>
+    <header class="text-gray-200 bg-gray-900 body-font">
+  <div class="container mx-auto flex flex-wrap p-5 flex-col md:flex-row items-center justify-end gap-4">
+    <button class="inline-flex items-center bg-gray-800 border-0 py-2 px-4 focus:outline-none hover:bg-gray-700 rounded text-base">
+      Signup for a Business Partner
+      <svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="w-4 h-4 ml-1" viewBox="0 0 24 24">
+        <path d="M5 12h14M12 5l7 7-7 7"></path>
+      </svg>
+    </button>
+    <button class="inline-flex items-center bg-gray-800 border-0 py-2 px-4 focus:outline-none hover:bg-gray-700 rounded text-base">
+      Signup to be a Restaurant Partner
+      <svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="w-4 h-4 ml-1" viewBox="0 0 24 24">
+        <path d="M5 12h14M12 5l7 7-7 7"></path>
+      </svg>
+    </button>
+  </div>
+</header>
+
+</header>
+    <div class="top">
+
+        <div class="m1">
+            <header class="text-gray-400 body-font">
+                <div class="container mx-auto flex flex-wrap p-5 flex-col md:flex-row items-center">
+                    <a class="flex title-font font-medium items-center text-white mb-4 md:mb-0">
+                        <!-- <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round"
+                        stroke-linejoin="round" stroke-width="2"
+                        class="w-10 h-10 text-white p-2 bg-pink-500 rounded-full" viewBox="0 0 24 24"
+                        data-darkreader-inline-stroke="" style="--darkreader-inline-stroke: currentColor;">
+                        <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path>
+                    </svg> -->
+                        <span class="ml-3 text-xl">ShopWith_Me</span>
+                    </a>
+                    <nav class=" navbar md:ml-auto md:mr-auto flex flex-wrap items-center text-base justify-center">
+
+                        <a class="mr-5 hover:text-white" href="">Home</a>
+                        <a class="mr-5 hover:text-white" href="">Contact</a>
+                        <a class="mr-5 hover:text-white" href="">About</a>
+                        <a class="mr-5 hover:text-white" href="">Services</a>
+                    </nav>
+                    <button
+                        class=" btn inline-flex items-center bg-gray-800 border-0 py-1 px-3 focus:outline-none hover:bg-gray-700 rounded text-base mt-4 md:mt-0">Login
+                        <svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                            stroke-width="2" class="w-4 h-4 ml-1" viewBox="0 0 24 24" data-darkreader-inline-stroke=""
+                            style="--darkreader-inline-stroke: currentColor;">
+                            <path d="M5 12h14M12 5l7 7-7 7"></path>
+                        </svg>
+                    </button>
+                </div>
+            </header>
+        </div>
+        <section class="text-gray-600 body-font">
+            <div class="container mx-auto flex px-5 py-24 items-center justify-center flex-col">
+                <!-- <img class="lg:w-2/6 md:w-3/6 w-5/6 mb-10 object-cover object-center rounded" alt="hero" src="https://dummyimage.com/720x600"> -->
+                <div class="text-center lg:w-2/3 w-full">
+                    <h1 class=" heading title-font sm:text-4xl text-3xl mb-4 font-medium text-gray-900">🍔 Delicious Food, Delivered Fast!</h1>
+                    <p class=" para mb-8 leading-relaxed">Hungry? Skip the wait! From sizzling burgers and cheesy pizzas to
+                        fresh salads and sweet desserts, we deliver your favorite meals straight from local restaurants
+                        to your doorstep. Fresh, hot, and ready to enjoy — anytime, anywhere.</p>
+                    <div class="flex justify-center">
+                        <button
+                            class="inline-flex text-white bg-indigo-500 border-0 py-2 px-6 focus:outline-none hover:bg-indigo-600 rounded text-lg">Order Now</button>
+                        <button
+                            class="ml-4 inline-flex text-gray-700 bg-gray-100 border-0 py-2 px-6 focus:outline-none hover:bg-gray-200 rounded text-lg">View Menu</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+
+<section class="text-gray-600 body-font">
+    <h1 class="menu">Our Menu</h1>
+  <div class="container px-5 py-24 mx-auto">
+     
+    <div class="flex flex-wrap -m-4">
+         
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-full h-full block" src="https://i.pinimg.com/736x/ae/a7/76/aea77686ef7abd6b426332cf3018e095.jpg">
+        </a>
+        <div class="mt-4">
+          <h3 class="text-gray-500 text-xs tracking-widest title-font mb-1">CATEGORY</h3>
+          <h2 class="text-gray-900 title-font text-lg font-medium">🍔 Burgers</h2>
+          <p class="mt-1">$16.00</p>
+        </div>
+      </div>
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-full h-full block" src="https://i.pinimg.com/736x/ab/e6/57/abe65721a6d06545c99230151aab0177.jpg">
+        </a>
+        <div class="mt-4">
+          <h3 class="text-gray-500 text-xs tracking-widest title-font mb-1">CATEGORY</h3>
+          <h2 class="text-gray-900 title-font text-lg font-medium">🍕 Pizza</h2>
+          <p class="mt-1">$21.15</p>
+        </div>
+      </div>
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-full h-full block" src="https://i.pinimg.com/736x/53/c5/0c/53c50c5302081c44e6d32e2cb6ea0c50.jpg">
+        </a>
+        <div class="mt-4">
+          <h3 class="text-gray-500 text-xs tracking-widest title-font mb-1">CATEGORY</h3>
+          <h2 class="text-gray-900 title-font text-lg font-medium">🍝 Pasta</h2>
+          <p class="mt-1">$12.00</p>
+        </div>
+      </div>
+       <div class="lg:w-1/4 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-full h-full block" src="https://i.pinimg.com/736x/57/58/8b/57588b32c55b721df9710bfe1093fe1f.jpg">
+        </a>
+        <div class="mt-4">
+          <h3 class="text-gray-500 text-xs tracking-widest title-font mb-1">CATEGORY</h3>
+          <h2 class="text-gray-900 title-font text-lg font-medium">🍛 Biryani
+</h2>
+          <p class="mt-1">$12.00</p>
+        </div>
+      </div>
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-full h-full block" src="https://i.pinimg.com/736x/69/04/78/690478c81f7813dddb4f2bb516f3af05.jpg">
+        </a>
+        <div class="mt-4">
+          <h3 class="text-gray-500 text-xs tracking-widest title-font mb-1">CATEGORY</h3>
+          <h2 class="text-gray-900 title-font text-lg font-medium">🍩 Desserts</h2>
+          <p class="mt-1">$18.40</p>
+        </div>
+      </div>
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-full h-full block" src="https://i.pinimg.com/736x/ba/a3/b6/baa3b691a39e84170c7c34e47917d828.jpg">
+        </a>
+        <div class="mt-4">
+          <h3 class="text-gray-500 text-xs tracking-widest title-font mb-1">CATEGORY</h3>
+          <h2 class="text-gray-900 title-font text-lg font-medium">🍧 Ice Cream & Frozen Treats</h2>
+          <p class="mt-1">$16.00</p>
+        </div>
+      </div>
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-full h-full block" src="https://i.pinimg.com/1200x/1f/11/1e/1f111e26039fc9f170c15b7d3ff4337e.jpg">
+        </a>
+        <div class="mt-4">
+          <h3 class="text-gray-500 text-xs tracking-widest title-font mb-1">CATEGORY</h3>
+          <h2 class="text-gray-900 title-font text-lg font-medium">🍩 Donuts</h2>
+          <p class="mt-1">$21.15</p>
+        </div>
+      </div>
+      
+      <div class="lg:w-1/4 md:w-1/2 p-4 w-full">
+        <a class="block relative h-48 rounded overflow-hidden">
+          <img alt="ecommerce" class="object-cover object-center w-full h-full block" src="https://i.pinimg.com/1200x/6b/e8/e9/6be8e9a57e56fa8fc19eab531582a956.jpg">
+        </a>
+        <div class="mt-4">
+          <h3 class="text-gray-500 text-xs tracking-widest title-font mb-1">CATEGORY</h3>
+          <h2 class="text-gray-900 title-font text-lg font-medium">🧁 Cupcakes</h2>
+          <p class="mt-1">$18.40</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="text-gray-600 body-font bg-gradient-to-b from-yellow-50 to-red-50">
+  <div class="container px-5 py-24 mx-auto">
+    <div class="flex flex-col">
+      <div class="h-1 bg-red-200 rounded overflow-hidden">
+        <div class="w-24 h-full bg-red-500"></div>
+      </div>
+      <div class="flex flex-wrap sm:flex-row flex-col py-6 mb-12">
+        <h1 class="sm:w-2/5 text-red-700 font-bold title-font text-3xl mb-2 sm:mb-0">
+          🍕 Pizza, Cakes & Family Deals
+        </h1>
+        <p class="sm:w-3/5 leading-relaxed text-base sm:pl-10 pl-0 text-gray-700">
+          Delicious meals for every occasion — fresh, fast, and delivered hot to your door!
+        </p>
+      </div>
+    </div>
+
+    <div class="flex flex-wrap sm:-m-4 -mx-4 -mb-10 -mt-4">
+      <!-- Pizza Deal -->
+      <div class="p-4 md:w-1/3 sm:mb-0 mb-6">
+        <div class="rounded-lg h-64 overflow-hidden shadow-lg">
+          <img alt="Pizza Deal" class="object-cover object-center h-full w-full" src="https://images.unsplash.com/photo-1594007654729-407eedc4be65?auto=format&fit=crop&w=800&q=80">
+        </div>
+        <h2 class="text-xl font-bold title-font text-red-700 mt-5">🍕 Buy 1 Get 1 Free Pizza</h2>
+        <p class="text-base leading-relaxed mt-2">Order any large pizza and get another absolutely free! Limited time only.</p>
+        <a class="text-white bg-green-500 px-4 py-2 rounded mt-3 inline-flex items-center hover:bg-green-600 cursor-pointer">
+          Order Now
+          <svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+            class="w-4 h-4 ml-2" viewBox="0 0 24 24">
+            <path d="M5 12h14M12 5l7 7-7 7"></path>
+          </svg>
+        </a>
+      </div>
+
+      <!-- Event Cakes -->
+      <div class="p-4 md:w-1/3 sm:mb-0 mb-6">
+        <div class="rounded-lg h-64 overflow-hidden shadow-lg">
+          <img alt="Event Cake" class="object-cover object-center h-full w-full" src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=800&q=80">
+        </div>
+        <h2 class="text-xl font-bold title-font text-pink-600 mt-5">🎂 Custom Event Cakes</h2>
+        <p class="text-base leading-relaxed mt-2">Make every occasion special with our beautifully designed and delicious cakes.</p>
+        <a class="text-white bg-pink-500 px-4 py-2 rounded mt-3 inline-flex items-center hover:bg-pink-600 cursor-pointer">
+          Customize
+          <svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+            class="w-4 h-4 ml-2" viewBox="0 0 24 24">
+            <path d="M5 12h14M12 5l7 7-7 7"></path>
+          </svg>
+        </a>
+      </div>
+
+      <!-- Family Deals -->
+      <div class="p-4 md:w-1/3 sm:mb-0 mb-6">
+        <div class="rounded-lg h-64 overflow-hidden shadow-lg">
+          <img alt="Family Deal" class="object-cover object-center h-full w-full" src="https://i.pinimg.com/1200x/77/32/2f/77322f963a2876b7580127c8fa16082f.jpg">
+        </div>
+        <h2 class="text-xl font-bold title-font text-yellow-600 mt-5">👨‍👩‍👧‍👦 Family Feast</h2>
+        <p class="text-base leading-relaxed mt-2">Big portions, small prices — perfect for sharing with your loved ones.</p>
+        <a class="text-white bg-yellow-500 px-4 py-2 rounded mt-3 inline-flex items-center hover:bg-yellow-600 cursor-pointer">
+          Grab Deal
+          <svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+            class="w-4 h-4 ml-2" viewBox="0 0 24 24">
+            <path d="M5 12h14M12 5l7 7-7 7"></path>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="text-gray-600 body-font">
+  <div class="container px-5 py-24 mx-auto flex flex-wrap">
+
+    <!-- Step 1 -->
+    <div class="flex relative pt-10 pb-20 sm:items-center md:w-2/3 mx-auto">
+      <div class="h-full w-6 absolute inset-0 flex items-center justify-center">
+        <div class="h-full w-1 bg-gray-300 pointer-events-none"></div>
+      </div>
+      <div class="flex-shrink-0 w-8 h-8 rounded-full mt-10 sm:mt-0 inline-flex items-center justify-center bg-red-500 text-white font-bold relative z-10">1</div>
+      <div class="flex-grow md:pl-8 pl-6 flex sm:items-center items-start flex-col sm:flex-row">
+        <div class="flex-shrink-0 w-24 h-24 bg-red-100 text-red-500 rounded-full inline-flex items-center justify-center text-4xl">
+          🍔
+        </div>
+        <div class="flex-grow sm:pl-6 mt-6 sm:mt-0">
+          <h2 class="font-bold title-font text-gray-900 mb-1 text-xl">Browse Menu</h2>
+          <p class="leading-relaxed text-gray-700">Explore a wide variety of pizzas, burgers, pasta, and more — all in one app.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Step 2 -->
+    <div class="flex relative pb-20 sm:items-center md:w-2/3 mx-auto">
+      <div class="h-full w-6 absolute inset-0 flex items-center justify-center">
+        <div class="h-full w-1 bg-gray-300 pointer-events-none"></div>
+      </div>
+      <div class="flex-shrink-0 w-8 h-8 rounded-full mt-10 sm:mt-0 inline-flex items-center justify-center bg-yellow-500 text-white font-bold relative z-10">2</div>
+      <div class="flex-grow md:pl-8 pl-6 flex sm:items-center items-start flex-col sm:flex-row">
+        <div class="flex-shrink-0 w-24 h-24 bg-yellow-100 text-yellow-500 rounded-full inline-flex items-center justify-center text-4xl">
+          🛒
+        </div>
+        <div class="flex-grow sm:pl-6 mt-6 sm:mt-0">
+          <h2 class="font-bold title-font text-gray-900 mb-1 text-xl">Place Order</h2>
+          <p class="leading-relaxed text-gray-700">Select your favorite dishes, customize them, and checkout securely in seconds.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Step 3 -->
+    <div class="flex relative pb-20 sm:items-center md:w-2/3 mx-auto">
+      <div class="h-full w-6 absolute inset-0 flex items-center justify-center">
+        <div class="h-full w-1 bg-gray-300 pointer-events-none"></div>
+      </div>
+      <div class="flex-shrink-0 w-8 h-8 rounded-full mt-10 sm:mt-0 inline-flex items-center justify-center bg-blue-500 text-white font-bold relative z-10">3</div>
+      <div class="flex-grow md:pl-8 pl-6 flex sm:items-center items-start flex-col sm:flex-row">
+        <div class="flex-shrink-0 w-24 h-24 bg-blue-100 text-blue-500 rounded-full inline-flex items-center justify-center text-4xl">
+          🚗
+        </div>
+        <div class="flex-grow sm:pl-6 mt-6 sm:mt-0">
+          <h2 class="font-bold title-font text-gray-900 mb-1 text-xl">Track Delivery</h2>
+          <p class="leading-relaxed text-gray-700">Follow your order in real-time until it arrives at your doorstep.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Step 4 -->
+    <div class="flex relative pb-10 sm:items-center md:w-2/3 mx-auto">
+      <div class="h-full w-6 absolute inset-0 flex items-center justify-center">
+        <div class="h-full w-1 bg-gray-300 pointer-events-none"></div>
+      </div>
+      <div class="flex-shrink-0 w-8 h-8 rounded-full mt-10 sm:mt-0 inline-flex items-center justify-center bg-green-500 text-white font-bold relative z-10">4</div>
+      <div class="flex-grow md:pl-8 pl-6 flex sm:items-center items-start flex-col sm:flex-row">
+        <div class="flex-shrink-0 w-24 h-24 bg-green-100 text-green-500 rounded-full inline-flex items-center justify-center text-4xl">
+          😋
+        </div>
+        <div class="flex-grow sm:pl-6 mt-6 sm:mt-0">
+          <h2 class="font-bold title-font text-gray-900 mb-1 text-xl">Enjoy Your Meal</h2>
+          <p class="leading-relaxed text-gray-700">Sit back, relax, and savor your delicious food — fresh and hot.</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+ <section class="text-gray-600 body-font">
+  <div class="container px-5 py-24 mx-auto">
+    <div class="flex flex-wrap w-full mb-20">
+      <div class="lg:w-1/2 w-full mb-6 lg:mb-0">
+        <h1 class="sm:text-3xl text-2xl font-medium title-font mb-2 text-gray-900">Find us in these cities and many more!</h1>
+        <div class="h-1 w-20 bg-indigo-500 rounded"></div>
+      </div>
+    </div>
+    <div class="flex flex-wrap -m-4">
+      
+      <!-- Islamabad -->
+      <div class="xl:w-1/4 md:w-1/2 p-4">
+        <div class="bg-gray-100 p-6 rounded-lg transition duration-300 ease-in-out transform hover:-translate-y-2 hover:shadow-2xl">
+          <img class="h-40 rounded w-full object-cover object-center mb-6 transition duration-300 ease-in-out transform hover:scale-110" src="https://i.pinimg.com/1200x/21/26/5f/21265fa5995bcd3866243cdec09e74ff.jpg" alt="Islamabad">
+          <h2 class="text-lg text-gray-900 font-medium title-font mb-4">Islamabad</h2>
+        </div>
+      </div>
+
+      <!-- Karachi -->
+      <div class="xl:w-1/4 md:w-1/2 p-4">
+        <div class="bg-gray-100 p-6 rounded-lg transition duration-300 ease-in-out transform hover:-translate-y-2 hover:shadow-2xl">
+          <img class="h-40 rounded w-full object-cover object-center mb-6 transition duration-300 ease-in-out transform hover:scale-110" src="https://i.pinimg.com/1200x/1b/92/62/1b92627cef93d2cfa3e8e5f5916a999a.jpg" alt="Karachi">
+          <h2 class="text-lg text-gray-900 font-medium title-font mb-4">Karachi</h2>
+        </div>
+      </div>
+
+      <!-- Lahore -->
+      <div class="xl:w-1/4 md:w-1/2 p-4">
+        <div class="bg-gray-100 p-6 rounded-lg transition duration-300 ease-in-out transform hover:-translate-y-2 hover:shadow-2xl">
+          <img class="h-40 rounded w-full object-cover object-center mb-6 transition duration-300 ease-in-out transform hover:scale-110" src="https://i.pinimg.com/1200x/58/76/b3/5876b3a1c261734cad723998f734f92d.jpg" alt="Lahore">
+          <h2 class="text-lg text-gray-900 font-medium title-font mb-4">Lahore</h2>
+        </div>
+      </div>
+
+      <!-- Jhelum -->
+      <div class="xl:w-1/4 md:w-1/2 p-4">
+        <div class="bg-gray-100 p-6 rounded-lg transition duration-300 ease-in-out transform hover:-translate-y-2 hover:shadow-2xl">
+          <img class="h-40 rounded w-full object-cover object-center mb-6 transition duration-300 ease-in-out transform hover:scale-110" src="https://i.pinimg.com/1200x/cf/6c/03/cf6c0314d5eac1c057f54a56d04c61d2.jpg" alt="Jhelum">
+          <h2 class="text-lg text-gray-900 font-medium title-font mb-4">Jhelum</h2>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="text-gray-600 body-font" style="background-color: #eb0d32;">
+  <div class="container px-5 py-24 mx-auto flex items-center md:flex-row flex-col">
+    <div class="flex flex-col md:pr-10 md:mb-0 mb-6 pr-0 w-full md:w-auto md:text-left text-center">
+      <h2 class="text-xs text-white tracking-widest font-medium title-font mb-1">DOWNLOAD FOOD DELIVERY APP</h2>
+      <h1 class="md:text-3xl text-2xl font-bold title-font text-white">Download the Food & Groceries You love❤️</h1>
+    </div>
+    <div class="flex md:ml-auto md:mr-0 mx-auto items-center flex-shrink-0 space-x-4">
+      <button class="bg-white text-pink-600 inline-flex py-3 px-5 rounded-lg items-center hover:bg-pink-100 focus:outline-none">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="w-6 h-6" viewBox="0 0 512 512">
+          <path d="M99.617 8.057a50.191 50.191 0 00-38.815-6.713l230.932 230.933 74.846-74.846L99.617 8.057zM32.139 20.116c-6.441 8.563-10.148 19.077-10.148 30.199v411.358c0 11.123 3.708 21.636 10.148 30.199l235.877-235.877L32.139 20.116zM464.261 212.087l-67.266-37.637-81.544 81.544 81.548 81.548 67.273-37.64c16.117-9.03 25.738-25.442 25.738-43.908s-9.621-34.877-25.749-43.907zM291.733 279.711L60.815 510.629c3.786.891 7.639 1.371 11.492 1.371a50.275 50.275 0 0027.31-8.07l266.965-149.372-74.849-74.847z"></path>
+        </svg>
+        <span class="ml-4 flex items-start flex-col leading-none">
+          <span class="text-xs text-gray-600 mb-1">GET IT ON</span>
+          <span class="title-font font-medium">Google Play</span>
+        </span>
+      </button>
+      <button class="bg-white text-pink-600 inline-flex py-3 px-5 rounded-lg items-center hover:bg-pink-100 focus:outline-none">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="w-6 h-6" viewBox="0 0 305 305">
+          <path d="M40.74 112.12c-25.79 44.74-9.4 112.65 19.12 153.82C74.09 286.52 88.5 305 108.24 305c.37 0 .74 0 1.13-.02 9.27-.37 15.97-3.23 22.45-5.99 7.27-3.1 14.8-6.3 26.6-6.3 11.22 0 18.39 3.1 25.31 6.1 6.83 2.95 13.87 6 24.26 5.81 22.23-.41 35.88-20.35 47.92-37.94a168.18 168.18 0 0021-43l.09-.28a2.5 2.5 0 00-1.33-3.06l-.18-.08c-3.92-1.6-38.26-16.84-38.62-58.36-.34-33.74 25.76-51.6 31-54.84l.24-.15a2.5 2.5 0 00.7-3.51c-18-26.37-45.62-30.34-56.73-30.82a50.04 50.04 0 00-4.95-.24c-13.06 0-25.56 4.93-35.61 8.9-6.94 2.73-12.93 5.09-17.06 5.09-4.64 0-10.67-2.4-17.65-5.16-9.33-3.7-19.9-7.9-31.1-7.9l-.79.01c-26.03.38-50.62 15.27-64.18 38.86z"></path>
+          <path d="M212.1 0c-15.76.64-34.67 10.35-45.97 23.58-9.6 11.13-19 29.68-16.52 48.38a2.5 2.5 0 002.29 2.17c1.06.08 2.15.12 3.23.12 15.41 0 32.04-8.52 43.4-22.25 11.94-14.5 17.99-33.1 16.16-49.77A2.52 2.52 0 00212.1 0z"></path>
+        </svg>
+        <span class="ml-4 flex items-start flex-col leading-none">
+          <span class="text-xs text-gray-600 mb-1">Download on the</span>
+          <span class="title-font font-medium">App Store</span>
+        </span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<section class="text-gray-800 body-font bg-gradient-to-b from-yellow-50 to-red-50">
+  <div class="container px-5 py-24 mx-auto">
+    <div class="text-center mb-20">
+      <h1 class="sm:text-4xl text-3xl font-extrabold text-red-600 mb-4">Delicious Deals, Delivered Fast</h1>
+      <p class="text-lg leading-relaxed xl:w-2/4 lg:w-3/4 mx-auto text-gray-700">
+        From sizzling pizzas to mouthwatering cakes and family feasts — your cravings, our priority.
+      </p>
+    </div>
+
+    <div class="flex flex-wrap -m-4">
+
+      <!-- Pizza Section -->
+      <div class="p-4 lg:w-1/4 sm:w-1/2 w-full">
+        <h2 class="font-bold title-font tracking-widest text-lg text-red-500 mb-4 text-center">🍕 PIZZA</h2>
+        <nav class="flex flex-col items-center space-y-2.5">
+          <a class="hover:text-red-600 font-medium">
+            <span class="bg-red-100 text-red-500 w-6 h-6 mr-2 rounded-full inline-flex items-center justify-center">✔</span>
+            Margherita
+          </a>
+          <a class="hover:text-red-600 font-medium">
+            <span class="bg-red-100 text-red-500 w-6 h-6 mr-2 rounded-full inline-flex items-center justify-center">✔</span>
+            Pepperoni Feast
+          </a>
+          <a class="hover:text-red-600 font-medium">
+            <span class="bg-red-100 text-red-500 w-6 h-6 mr-2 rounded-full inline-flex items-center justify-center">✔</span>
+            Veggie Delight
+          </a>
+          <a class="hover:text-red-600 font-medium">
+            <span class="bg-red-100 text-red-500 w-6 h-6 mr-2 rounded-full inline-flex items-center justify-center">✔</span>
+            BBQ Chicken
+          </a>
+        </nav>
+      </div>
+
+      <!-- Events Cake -->
+      <div class="p-4 lg:w-1/4 sm:w-1/2 w-full">
+        <h2 class="font-bold title-font tracking-widest text-lg text-pink-500 mb-4 text-center">🎂 EVENTS CAKE</h2>
+        <nav class="flex flex-col items-center space-y-2.5">
+          <a class="hover:text-pink-600 font-medium">
+            <span class="bg-pink-100 text-pink-500 w-6 h-6 mr-2 rounded-full inline-flex items-center justify-center">✔</span>
+            Chocolate Truffle
+          </a>
+          <a class="hover:text-pink-600 font-medium">
+            <span class="bg-pink-100 text-pink-500 w-6 h-6 mr-2 rounded-full inline-flex items-center justify-center">✔</span>
+            Red Velvet
+          </a>
+          <a class="hover:text-pink-600 font-medium">
+            <span class="bg-pink-100 text-pink-500 w-6 h-6 mr-2 rounded-full inline-flex items-center justify-center">✔</span>
+            Black Forest
+          </a>
+          <a class="hover:text-pink-600 font-medium">
+            <span class="bg-pink-100 text-pink-500 w-6 h-6 mr-2 rounded-full inline-flex items-center justify-center">✔</span>
+            Custom Theme Cake
+          </a>
+        </nav>
+      </div>
+
+      <!-- Family Deals -->
+      <div class="p-4 lg:w-1/4 sm:w-1/2 w-full">
+        <h2 class="font-bold title-font tracking-widest text-lg text-green-500 mb-4 text-center">👨‍👩‍👧‍👦 FAMILY DEALS</h2>
+        <nav class="flex flex-col items-center space-y-2.5">
+          <a class="hover:text-green-600 font-medium">
+            <span class="bg-green-100 text-green-500 w-6 h-6 mr-2 rounded-full inline-flex items-center justify-center">✔</span>
+            Weekend Combo
+          </a>
+          <a class="hover:text-green-600 font-medium">
+            <span class="bg-green-100 text-green-500 w-6 h-6 mr-2 rounded-full inline-flex items-center justify-center">✔</span>
+            Family Feast
+          </a>
+          <a class="hover:text-green-600 font-medium">
+            <span class="bg-green-100 text-green-500 w-6 h-6 mr-2 rounded-full inline-flex items-center justify-center">✔</span>
+            Party Pack
+          </a>
+          <a class="hover:text-green-600 font-medium">
+            <span class="bg-green-100 text-green-500 w-6 h-6 mr-2 rounded-full inline-flex items-center justify-center">✔</span>
+            Friends Special
+          </a>
+        </nav>
+      </div>
+
+      <!-- Special Offers -->
+      <div class="p-4 lg:w-1/4 sm:w-1/2 w-full">
+        <h2 class="font-bold title-font tracking-widest text-lg text-orange-500 mb-4 text-center">🔥 SPECIAL OFFERS</h2>
+        <nav class="flex flex-col items-center space-y-2.5">
+          <a class="hover:text-orange-600 font-medium">
+            <span class="bg-orange-100 text-orange-500 w-6 h-6 mr-2 rounded-full inline-flex items-center justify-center">✔</span>
+            Buy 1 Get 1 Free
+          </a>
+          <a class="hover:text-orange-600 font-medium">
+            <span class="bg-orange-100 text-orange-500 w-6 h-6 mr-2 rounded-full inline-flex items-center justify-center">✔</span>
+            20% Off Today
+          </a>
+          <a class="hover:text-orange-600 font-medium">
+            <span class="bg-orange-100 text-orange-500 w-6 h-6 mr-2 rounded-full inline-flex items-center justify-center">✔</span>
+            Student Discount
+          </a>
+          <a class="hover:text-orange-600 font-medium">
+            <span class="bg-orange-100 text-orange-500 w-6 h-6 mr-2 rounded-full inline-flex items-center justify-center">✔</span>
+            Midnight Deals
+          </a>
+        </nav>
+      </div>
+
+    </div>
+
+    <button class="flex mx-auto mt-16 text-white bg-red-500 hover:bg-red-600 border-0 py-3 px-10 focus:outline-none rounded-full text-lg font-semibold shadow-lg transform hover:scale-105 transition">
+      Order Now 🍽
+    </button>
+  </div>
+</section>
+
+<section class="text-gray-600 body-font">
+  <div class="container px-5 py-24 mx-auto">
+    <div class="flex flex-wrap -m-4 text-center">
+      <div class="p-4 sm:w-1/4 w-1/2">
+        <h2 class="title-font font-medium sm:text-4xl text-3xl text-gray-900">2.7K</h2>
+        <p class="leading-relaxed">Users</p>
+      </div>
+      <div class="p-4 sm:w-1/4 w-1/2">
+        <h2 class="title-font font-medium sm:text-4xl text-3xl text-gray-900">1.8K</h2>
+        <p class="leading-relaxed">Subscribes</p>
+      </div>
+      <div class="p-4 sm:w-1/4 w-1/2">
+        <h2 class="title-font font-medium sm:text-4xl text-3xl text-gray-900">35</h2>
+        <p class="leading-relaxed">Downloads</p>
+      </div>
+      <div class="p-4 sm:w-1/4 w-1/2">
+        <h2 class="title-font font-medium sm:text-4xl text-3xl text-gray-900">4</h2>
+        <p class="leading-relaxed">Products</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="text-gray-600 body-font">
+  <div class="container px-5 py-24 mx-auto">
+    
+    <!-- Heading -->
+    <div class="text-center mb-20" style="color: black" >
+      <h1 class="sm:text-3xl text-2xl font-medium title-font text-gray-900 mb-4">Our Delicious Menu</h1>
+      <p class="text-base leading-relaxed xl:w-2/4 lg:w-3/4 mx-auto">
+        Explore our curated selection of dishes, from appetizers to desserts and refreshing beverages. Every bite crafted with love.
+      </p>
+    </div>
+
+    <!-- Food Categories -->
+    <div class="flex flex-wrap -m-4">
+      
+      <!-- Appetizers -->
+      <div class="p-4 lg:w-1/4 sm:w-1/2 w-full">
+        <h2 class="font-medium title-font tracking-widest text-gray-900 mb-4 text-sm text-center sm:text-left">APPETIZERS</h2>
+        <nav class="flex flex-col sm:items-start sm:text-left text-center items-center space-y-2.5">
+          <a class="flex items-center text-gray-700 hover:text-indigo-500 transition">
+            <span class="mr-2">🥗</span> Caesar Salad
+          </a>
+          <a class="flex items-center text-gray-700 hover:text-indigo-500 transition">
+            <span class="mr-2">🧆</span> Falafel
+          </a>
+          <a class="flex items-center text-gray-700 hover:text-indigo-500 transition">
+            <span class="mr-2">🍤</span> Garlic Shrimp
+          </a>
+          <a class="flex items-center text-gray-700 hover:text-indigo-500 transition">
+            <span class="mr-2">🥟</span> Dumplings
+          </a>
+          <a class="flex items-center text-gray-700 hover:text-indigo-500 transition">
+            <span class="mr-2">🌮</span> Mini Tacos
+          </a>
+        </nav>
+      </div>
+
+      <!-- Main Course -->
+      <div class="p-4 lg:w-1/4 sm:w-1/2 w-full">
+        <h2 class="font-medium title-font tracking-widest text-gray-900 mb-4 text-sm text-center sm:text-left">MAIN COURSE</h2>
+        <nav class="flex flex-col sm:items-start sm:text-left text-center items-center space-y-2.5">
+          <a class="flex items-center text-gray-700 hover:text-indigo-500 transition">
+            <span class="mr-2">🍕</span> Margherita Pizza
+          </a>
+          <a class="flex items-center text-gray-700 hover:text-indigo-500 transition">
+            <span class="mr-2">🍔</span> Classic Burger
+          </a>
+          <a class="flex items-center text-gray-700 hover:text-indigo-500 transition">
+            <span class="mr-2">🍝</span> Spaghetti Carbonara
+          </a>
+          <a class="flex items-center text-gray-700 hover:text-indigo-500 transition">
+            <span class="mr-2">🥩</span> Grilled Steak
+          </a>
+          <a class="flex items-center text-gray-700 hover:text-indigo-500 transition">
+            <span class="mr-2">🍛</span> Chicken Curry
+          </a>
+        </nav>
+      </div>
+
+      <!-- Desserts -->
+      <div class="p-4 lg:w-1/4 sm:w-1/2 w-full">
+        <h2 class="font-medium title-font tracking-widest text-gray-900 mb-4 text-sm text-center sm:text-left">DESSERTS</h2>
+        <nav class="flex flex-col sm:items-start sm:text-left text-center items-center space-y-2.5">
+          <a class="flex items-center text-gray-700 hover:text-indigo-500 transition">
+            <span class="mr-2">🍰</span> Cheesecake
+          </a>
+          <a class="flex items-center text-gray-700 hover:text-indigo-500 transition">
+            <span class="mr-2">🧁</span> Cupcake
+          </a>
+          <a class="flex items-center text-gray-700 hover:text-indigo-500 transition">
+            <span class="mr-2">🍨</span> Ice Cream Sundae
+          </a>
+          <a class="flex items-center text-gray-700 hover:text-indigo-500 transition">
+            <span class="mr-2">🍮</span> Creme Brulee
+          </a>
+          <a class="flex items-center text-gray-700 hover:text-indigo-500 transition">
+            <span class="mr-2">🍩</span> Donuts
+          </a>
+        </nav>
+      </div>
+
+      <!-- Beverages -->
+      <div class="p-4 lg:w-1/4 sm:w-1/2 w-full">
+        <h2 class="font-medium title-font tracking-widest text-gray-900 mb-4 text-sm text-center sm:text-left">BEVERAGES</h2>
+        <nav class="flex flex-col sm:items-start sm:text-left text-center items-center space-y-2.5">
+          <a class="flex items-center text-gray-700 hover:text-indigo-500 transition">
+            <span class="mr-2">☕</span> Cappuccino
+          </a>
+          <a class="flex items-center text-gray-700 hover:text-indigo-500 transition">
+            <span class="mr-2">🍹</span> Mojito
+          </a>
+          <a class="flex items-center text-gray-700 hover:text-indigo-500 transition">
+            <span class="mr-2">🥤</span> Cola
+          </a>
+          <a class="flex items-center text-gray-700 hover:text-indigo-500 transition">
+            <span class="mr-2">🍵</span> Green Tea
+          </a>
+          <a class="flex items-center text-gray-700 hover:text-indigo-500 transition">
+            <span class="mr-2">🍷</span> Red Wine
+          </a>
+        </nav>
+      </div>
+
+    </div>
+
+    <!-- CTA Button -->
+    <button class="flex mx-auto mt-16 text-white bg-indigo-500 border-0 py-2 px-8 focus:outline-none hover:bg-indigo-600 rounded text-lg">
+      View Full Menu
+    </button>
+
+  </div>
+</section>
+
+
+
+</body>
+
+</html>
